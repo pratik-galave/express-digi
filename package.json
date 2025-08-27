@@ -1,0 +1,24 @@
+{
+  "name": "tea",
+  "version": "1.0.0",
+  "description": "tea manager",
+  "main": "express.js",
+  "type": "module",
+  "scripts": {
+    "start": "node express.js",
+    "dev": "nodemon express.js"
+    
+  },
+  "keywords": [
+    "tea",
+    "express"
+  ],
+  "author": "pratik galave",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
